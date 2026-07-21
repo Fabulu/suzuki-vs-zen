@@ -1,0 +1,19 @@
+# DO NOT DEPLOY — user review required first.
+#
+# This site makes public claims about a named scholar of a living tradition.
+# It is built and reviewed LOCALLY only. No deploy step exists in any npm
+# script, and this file ships disabled-by-default (BUILD_PLAN §9).
+#
+# Before any first deploy:
+#   1. The user reviews the built site in full (light + dark, wide + narrow).
+#   2. A brief legal sanity-check on fair use (cheap insurance).
+#   3. The user personally authorises the deploy.
+#
+# Only then, manually:  npx wrangler pages deploy dist --project-name suzuki-vs-zen
+#
+# Local preview (no deploy):  npx wrangler pages dev dist
+#                        or:  npx http-server dist -p 8787
+
+name = "suzuki-vs-zen"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-07-20"

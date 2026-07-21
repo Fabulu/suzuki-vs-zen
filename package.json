@@ -1,0 +1,16 @@
+{
+  "name": "suzuki-vs-zen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Suzuki vs. Zen — a static comparison instrument. Self-contained Node generator; zero runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "extract": "node tools/extract-chinese.mjs",
+    "validate": "node validate.mjs",
+    "test": "node --test test/",
+    "build": "node tools/extract-chinese.mjs && node build.mjs",
+    "serve": "node -e \"process.stdout.write('Serve with: npx http-server site/dist -p 8787  (or python -m http.server 8787 -d dist)\\n')\""
+  },
+  "comment": "No deploy script exists BY DESIGN. Deploy is gated on user review (BUILD_PLAN §9).",
+  "engines": { "node": ">=18" }
+}

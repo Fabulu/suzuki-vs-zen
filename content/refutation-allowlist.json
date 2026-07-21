@@ -1,0 +1,10 @@
+{
+  "_comment": "Gate 8 (import-word lint). Import words (ego, egoism, egoistic, unconscious, soul, godhead, psyche, subconscious) may appear in our own prose ONLY where listed here, i.e. explicit refutation/disputed-term contexts. Everywhere else they must live inside a suzuki.quote. Carve-out: 'soul' when glossing 魂 (per EGO_AUDIT).",
+  "no-mind-or-the-unconscious": ["unconscious"],
+  "egoism-or-the-posited-i": ["egoism"],
+  "soul-or-mind-mirror-verse": ["soul"],
+  "mirror-stand-nowhere-shining": ["soul"],
+  "method": ["ego", "unconscious", "soul", "godhead", "psyche", "subconscious"],
+  "fairness": ["ego", "unconscious", "soul", "godhead", "psyche"],
+  "findings": ["ego", "egoism", "unconscious", "soul", "godhead", "psyche"]
+}
